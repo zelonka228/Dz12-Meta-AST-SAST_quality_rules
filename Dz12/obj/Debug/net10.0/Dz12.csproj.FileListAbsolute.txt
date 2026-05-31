@@ -1,0 +1,14 @@
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\bin\Debug\net10.0\Dz12.exe
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\bin\Debug\net10.0\Dz12.deps.json
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\bin\Debug\net10.0\Dz12.runtimeconfig.json
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\bin\Debug\net10.0\Dz12.dll
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\bin\Debug\net10.0\Dz12.pdb
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\Dz12.GeneratedMSBuildEditorConfig.editorconfig
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\Dz12.AssemblyInfoInputs.cache
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\Dz12.AssemblyInfo.cs
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\Dz12.csproj.CoreCompileInputs.cache
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\Dz12.dll
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\refint\Dz12.dll
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\Dz12.pdb
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\Dz12.genruntimeconfig.cache
+D:\MetaPrograming\С#meta_dz\Dz12\Dz12\obj\Debug\net10.0\ref\Dz12.dll
